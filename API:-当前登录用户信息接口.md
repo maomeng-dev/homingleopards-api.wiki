@@ -4,7 +4,7 @@
 
 ## URL
 
-`api/backend/user/info`
+`/api/backend/user/info`
 
 ## Auth
 
