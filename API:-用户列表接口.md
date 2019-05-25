@@ -4,7 +4,7 @@
 
 ## URL
 
-`api/user/list`
+`api/backend/user/list`
 
 ## Auth
 
@@ -57,21 +57,18 @@
     },
     "list": [
       {
-        "index": 0,
-        "id": 1,
-        "title": "2017年带豹回家年报",
-        "modify_time": 1525336721402,
-        "type": 1,
-        "size": 24000,
-        "down_url": "https://cdn.homingleopards.org/resource/file/bring-leopards-home-annual-report-2017.pdf",
-        "tags": [
-          "带豹回家",
-          "年报",
-          "猫盟",
-          "荒野分析"
-        ]
+        "id":1,
+        "user_name":"maomeng",
+        "cre_time":"2019-05-24 23:59:00",
+        "is_super_user":true,
+        "last_login_ip":"127.0.0.1",
+        "last_login_time":"2019-05-24 23:59:00",
+        "group_id":1,
+        "status":1,
+        "create_by":"maomeng_admin"
       }
     ]
   }
 }
 ```
+
