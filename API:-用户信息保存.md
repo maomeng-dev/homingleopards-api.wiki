@@ -4,7 +4,7 @@
 
 ## URL
 
-`api/backend/user/save`
+`/api/backend/user/save`
 
 ## Auth
 
