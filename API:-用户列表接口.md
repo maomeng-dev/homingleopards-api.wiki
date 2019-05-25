@@ -4,7 +4,7 @@
 
 ## URL
 
-`api/backend/user/list`
+`/api/backend/user/list`
 
 ## Auth
 
