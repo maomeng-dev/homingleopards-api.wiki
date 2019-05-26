@@ -57,14 +57,31 @@
     },
     "list": [
       {
-        "id":1,
-        "user_name":"maomeng",
-        "cre_time":"2019-05-24 23:59:00",
+        "id":0,
+        "user_name":"maomeng_admin",
+        "nickname":"猫老大",
+        "avatar":"https://cdn.homingleopards.org/resource/image/2017/12/index-photos-8.jpg",
+        "cre_time":"1558837230000",
         "is_super_user":true,
         "last_login_ip":"127.0.0.1",
-        "last_login_time":"2019-05-24 23:59:00",
+        "last_login_time":"1558873462790",
         "group_id":1,
         "status":1,
+        "comment":"这个是管理员帐号！",
+        "create_by":"maomeng_admin"
+      },
+      {
+        "id":1,
+        "user_name":"konrumi",
+        "nickname":"赤赤赤赤狐",
+        "avatar":"https://cdn.homingleopards.org/resource/image/2017/12/index-photos-10.jpg",
+        "cre_time":"1558837230000",
+        "is_super_user":false,
+        "last_login_ip":"127.0.0.1",
+        "last_login_time":"1558873462790",
+        "group_id":1,
+        "status":1,
+        "comment":"这里写一些备注\n以防忘记重要的事情！",
         "create_by":"maomeng_admin"
       }
     ]
