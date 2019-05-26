@@ -18,13 +18,13 @@
 
 ### Params
 
-| Param    | Type | Require | Comment   |
-|----------|------|---------|-----------|
-| id     | Int  | *       | 用户id，为0或为空为新增，大于0则为更新  |
-| user_name     | string  |        | 用户名 |
-| user_pass     | string  |        | 密码 |
-| nickname      | string  |        | 昵称 |
-| comment       | string  |        | 备注 |
+| Param         | Type    | Require | Comment                              |
+|---------------|---------|---------|--------------------------------------|
+| id            | Int     | *       | 用户id，为0或为空为新增，大于0则为更新  |
+| user_name     | string  | *(新建) | 帐号                                 |
+| user_pass     | string  | *(新建) | 密码                                 |
+| nickname      | string  | *       | 昵称                                 |
+| comment       | string  |         | 备注                                 |
 
 ## Response
 
