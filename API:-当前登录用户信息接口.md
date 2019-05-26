@@ -34,7 +34,7 @@
         "id":1,
         "user_name":"konrumi",
         "nickname":"赤赤赤赤狐",
-        "avatar":"https://cdn.homingleopards.org/resource/image/2017/12/index-photos-10.jpg,
+        "avatar":"https://cdn.homingleopards.org/resource/image/2017/12/index-photos-10.jpg",
         "cre_time":"1558837230000",
         "is_super_user":false,
         "last_login_ip":"127.0.0.1",
